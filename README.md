@@ -117,7 +117,7 @@ ________________________________________<br>
 <img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/69ba9d08-a72c-4c42-9851-ae9fbeaf696e" />
 
 •	Successful pings PC ↔ PC<br>
-<img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/0a971553-0611-47ac-a309-91842dcecd62" />
+ <img width="1917" height="1013" alt="image" src="https://github.com/user-attachments/assets/965e6419-3c03-43d4-adbc-9d1a2b931d89" />
 
 <img width="1912" height="1023" alt="image" src="https://github.com/user-attachments/assets/ee90a629-dbc7-4c78-a32f-f56f93fd6206" />
 _______________________________<br>
