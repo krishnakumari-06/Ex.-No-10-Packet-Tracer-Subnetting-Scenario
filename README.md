@@ -121,6 +121,7 @@ ________________________________________<br>
 
 <img width="1912" height="1023" alt="image" src="https://github.com/user-attachments/assets/ee90a629-dbc7-4c78-a32f-f56f93fd6206" />
 _______________________________<br>
+
 ## Result
 The IPv4 subnetting scheme was successfully designed and implemented. Routers, switches, and PCs were configured with correct addressing. Connectivity within LANs and across WAN was verified.
 
